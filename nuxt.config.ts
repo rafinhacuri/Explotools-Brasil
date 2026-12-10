@@ -109,6 +109,7 @@ export default defineNuxtConfig({
   scripts: {
     registry: {
       metaPixel: { id: '1809820002998809', bundle: false, proxy: false, trigger: 'onNuxtReady' },
+      googleTagManager: { id: 'GTM-K5G45J7Z', bundle: false, proxy: false, trigger: 'onNuxtReady' },
     },
   },
   security: {
